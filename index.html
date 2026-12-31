@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>2027 축복 예언 메신저 🪷</title>
-<link rel="icon" type="image/png" href="assets/lotus_pink.png?v=3">
+<title>2027년 예언 메신저 🪷</title>
+<link rel="icon" type="image/png" href="assets/lotus_pink.png?v=4">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css">
 <!-- 공유 미리보기 (카톡·인스타·스레드) -->
-<meta property="og:title" content="2027 축복 예언 메신저">
-<meta property="og:description" content="이름·생년월일·고민을 적으면 2027년 너에게 닿는 축복 예언과 2027 축복 부적을 전해 줄게">
+<meta property="og:title" content="2027년 예언 메신저">
+<meta property="og:description" content="이름·생년월일·고민을 적으면 너에게 닿는 2027년 예언과 2027 축복 부적을 전해 줄게">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://songho33335.github.io/blessing-2027/">
 <meta property="og:image" content="https://songho33335.github.io/blessing-2027/og-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="2027 축복 예언 메신저 - 연꽃과 부처님이 담긴 2027 축복 부적 카드">
+<meta property="og:image:alt" content="2027년 예언 메신저 - 연꽃과 부처님이 담긴 2027 축복 부적 카드">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="2027 축복 예언 메신저">
-<meta name="twitter:description" content="이름·생년월일·고민을 적으면 2027년 너에게 닿는 축복 예언과 2027 축복 부적을 전해 줄게">
+<meta name="twitter:title" content="2027년 예언 메신저">
+<meta name="twitter:description" content="이름·생년월일·고민을 적으면 너에게 닿는 2027년 예언과 2027 축복 부적을 전해 줄게">
 <meta name="twitter:image" content="https://songho33335.github.io/blessing-2027/og-preview.png">
 <style>
 /* Look: retro MSN-Messenger desktop (hand-drawn XP pastel dawn sky + cream windows + blue title bars + green start taskbar)
@@ -449,31 +449,32 @@ body.gallery-open{overflow:hidden;}
 /* ---------- taskbar ---------- */
 .taskbar{
   position:sticky; bottom:0; z-index:70;
-  display:flex; align-items:center; gap:6px;
-  padding:6px 6px calc(6px + env(safe-area-inset-bottom));
+  display:flex; align-items:center; gap:5px;
+  padding:6px 5px calc(6px + env(safe-area-inset-bottom));
   background:linear-gradient(180deg, #F4F1E6 0%, #E6E0CF 45%, #DDD6C3 100%);
   border-top:2.2px solid var(--ink);
   box-shadow:0 -3px 0 rgba(44,40,36,.12);
   min-width:0;
 }
 .start-btn{
-  flex:none; min-height:44px; padding:5px 12px 5px 9px;
-  display:flex; align-items:center; gap:6px;
+  flex:none; min-height:44px; padding:5px 9px 5px 7px;
+  display:flex; align-items:center; gap:4px;
   background:linear-gradient(180deg,#CBE7A8 0%, #AED685 55%, #97C56D 100%);
   border:2px solid var(--ink); border-radius:9px 11px 10px 9px;
-  font-family:Galmuri11, Galmuri9, monospace; font-size:14.5px; color:#203016; font-style:normal;
+  font-family:Galmuri11, Galmuri9, monospace; font-size:13.5px; color:#203016; font-style:normal;
+  white-space:nowrap;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.6), 2px 2px 0 rgba(44,40,36,.3);
 }
-.start-btn img{width:22px; height:22px; object-fit:contain;}
+.start-btn img{width:20px; height:20px; object-fit:contain;}
 .start-btn:active{transform:translate(1px,1px);}
 .start-btn:focus-visible{outline:3px solid #1E2A38; outline-offset:1px;}
-.task-tabs{flex:1 1 auto; min-width:0; display:flex; gap:5px; overflow:hidden;}
+.task-tabs{flex:1 1 auto; min-width:0; display:flex; gap:4px;}
 .ttab{
-  flex:1 1 0; min-width:0; min-height:44px; padding:5px 10px;
-  display:flex; align-items:center; gap:6px;
+  flex:1 1 auto; min-width:0; min-height:44px; padding:0 6px;
+  display:flex; align-items:center; justify-content:center; gap:3px;
   border:2px solid var(--ink); border-radius:8px;
   background:var(--cream2); color:#2C2824;
-  font-family:Galmuri11, Galmuri9, Pretendard, monospace; font-size:12px; letter-spacing:-0.02em;
+  font-family:Galmuri11, Galmuri9, Pretendard, monospace; font-size:11px; letter-spacing:-0.03em;
   white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
   box-shadow:inset 1px 1px 0 rgba(255,255,255,.55);
 }
@@ -481,8 +482,8 @@ body.gallery-open{overflow:hidden;}
 .ttab:focus-visible{outline:2.5px solid #1E2A38; outline-offset:1px;}
 .ttab .n{font-weight:400; color:#8E2F55;}
 .clock{
-  flex:none; min-width:66px; text-align:right;
-  font-family:Galmuri11, Galmuri9, monospace; font-size:12.5px; color:#2C2824; padding-right:6px; white-space:nowrap;
+  flex:none; min-width:0; text-align:right;
+  font-family:Galmuri11, Galmuri9, monospace; font-size:11.5px; color:#2C2824; padding-right:1px; white-space:nowrap;
 }
 .startmenu{
   position:fixed; z-index:80;
@@ -536,6 +537,12 @@ body.gallery-open{overflow:hidden;}
   .tbtn{min-width:52px; font-size:10px;}
   .act-two{grid-template-columns:1fr;}
 }
+@media (max-width: 344px){
+  .start-btn{font-size:12px; padding:5px 7px 5px 5px; gap:3px;}
+  .start-btn img{width:18px; height:18px;}
+  .ttab{font-size:10px; padding:0 4px;}
+  .clock{font-size:10.5px;}
+}
 @media (prefers-reduced-motion: reduce){
   .win.tocking{animation:none;}
   .dotdot::after{animation:none;}
@@ -560,24 +567,24 @@ body.gallery-open{overflow:hidden;}
         <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="#BFE0A8" stroke="#2C2824" stroke-width="2.2"/><circle cx="20" cy="20" r="8.5" fill="#F3F0E4" stroke="#2C2824" stroke-width="1.7"/><circle cx="20" cy="20" r="3" fill="#2C2824"/><path d="M20 11.5v-3M28.5 20h3M20 28.5v3M11.5 20h-3" stroke="#2C2824" stroke-width="1.7" stroke-linecap="round"/></svg>
         <span>lotus.mp3</span>
       </button>
-      <button type="button" class="dico" id="icoBlessing" title="2027 축복 예언 받기">
+      <button type="button" class="dico" id="icoBlessing" title="2027년 예언 받기">
         <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 12h12l3 3h17v19a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" fill="#C9B6E4" stroke="#2C2824" stroke-width="2.2" stroke-linejoin="round"/><path d="M4 18h32" stroke="#2C2824" stroke-width="2"/><path d="M20 31c-1.8-2.8-4.8-4-7-3.8.7 3 3 5.3 7 5.8 4-.5 6.3-2.8 7-5.8-2.2-.2-5.2 1-7 3.8z" fill="#FFF6D6" stroke="#2C2824" stroke-width="1.6" stroke-linejoin="round"/><path d="M20 24.6c1.7 2 2.1 3.7 0 5.8-2.1-2.1-1.7-3.8 0-5.8z" fill="#F28BA5" stroke="#2C2824" stroke-width="1.4" stroke-linejoin="round"/></svg>
         <span>2027 Blessing</span>
       </button>
     </aside>
 
     <!-- main messenger window -->
-    <section class="win main-win" id="msgWin" aria-label="2027 축복 예언 메신저">
+    <section class="win main-win" id="msgWin" aria-label="2027년 예언 메신저">
       <header class="win-bar">
-        <img class="bar-ico" src="assets/lotus_pink.png?v=3" alt="">
-        <h1 class="win-title">2027 축복 예언 메신저</h1>
+        <img class="bar-ico" src="assets/lotus_pink.png?v=4" alt="">
+        <h1 class="win-title">2027년 예언 메신저</h1>
         <span class="win-btns" aria-hidden="true"><i>–</i><i>□</i><i class="x">✕</i></span>
       </header>
       <div class="menubar" aria-hidden="true">
         <span>File</span><span>Karma</span><span>Blessings</span><span>Help</span>
       </div>
       <div class="toolbar" role="toolbar" aria-label="메신저 도구">
-        <button type="button" class="tbtn" id="tbTock" title="톡! (2027 축복 예언 받기)">
+        <button type="button" class="tbtn" id="tbTock" title="톡! (2027년 예언 받기)">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a5.5 5.5 0 0 0-5.5 5.5v4L4.6 15.6c-.4.7.1 1.4.8 1.4h13.2c.7 0 1.2-.7.8-1.4l-1.9-3.1v-4A5.5 5.5 0 0 0 12 3z" fill="#F6C26B" stroke="#2C2824" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.8 19a2.3 2.3 0 0 0 4.4 0" fill="none" stroke="#2C2824" stroke-width="1.8" stroke-linecap="round"/></svg>
           <span>톡!</span>
         </button>
@@ -599,13 +606,13 @@ body.gallery-open{overflow:hidden;}
       <div class="chat-scroll" id="scrInput">
         <div class="chat-to">
           <span>To:</span> <b id="toName">친구야</b>
-          <span class="to-meta">2027 축복 예언 🪷</span>
+          <span class="to-meta">2027년 예언 🪷</span>
         </div>
         <div class="msg">
-          <div class="avatar"><img src="assets/buddha_pray.png?v=3" alt="2027 축복 예언 메신저"></div>
+          <div class="avatar"><img src="assets/buddha_pray.png?v=4" alt="2027년 예언 메신저"></div>
           <div class="bubble">
-            <div class="who">2027 축복 예언 메신저 <i>Online</i></div>
-            <p>안녕, <b>2027년</b> 너에게 닿는 작은 <b>축복 예언</b>이야. 이름이랑 생일, 그리고 요즘 마음에 걸린 일을 적어 줘 — 조용히 너의 이야기를 듣고 딱 지금 필요한 행운의 말을 전해 줄게.</p>
+            <div class="who">2027년 예언 메신저 <i>Online</i></div>
+            <p>안녕, 너에게 닿는 <b>2027년 예언</b>이야. 이름이랑 생일, 그리고 요즘 마음에 걸린 일을 적어 줘 — 조용히 너의 이야기를 듣고 딱 지금 필요한 행운의 말을 전해 줄게.</p>
             <p>다 적었으면 아래 버튼을 눌러 줘. 2027년의 축복이 조용히 네게 도착할 거야.</p>
           </div>
         </div>
@@ -631,7 +638,7 @@ body.gallery-open{overflow:hidden;}
               <button type="button" class="chip">그냥 오늘 기분 좋아지고 싶어</button>
             </div>
           </div>
-          <button class="btn-tock" id="btnDraw" type="submit">2027 축복 예언 받기</button>
+          <button class="btn-tock" id="btnDraw" type="submit">2027년 예언 받기</button>
           <p class="hint">마음에 걸린 일을 적어 주면, 지금 네게 꼭 필요한 2027 축복 한 장을 골라 전해 줄게 🪷</p>
         </form>
       </div>
@@ -643,16 +650,16 @@ body.gallery-open{overflow:hidden;}
           <span class="to-meta" id="resDate">2026.12.31</span>
         </div>
         <div class="rich-head">
-          <div class="avatar"><img id="resAvatar" src="assets/buddha_pray.png?v=3" alt=""></div>
+          <div class="avatar"><img id="resAvatar" src="assets/buddha_pray.png?v=4" alt=""></div>
           <div>
-            <div class="who-line">2027 축복 예언 메신저 <span class="online">Online</span></div>
-            <div class="sub" id="resSub">2027 축복 예언이 도착했어 🪷</div>
+            <div class="who-line">2027년 예언 메신저 <span class="online">Online</span></div>
+            <div class="sub" id="resSub">2027년 예언이 도착했어 🪷</div>
           </div>
         </div>
 
         <article class="prophecy" id="prophecyCard" aria-live="polite">
           <div class="p-top">
-            <span class="p-no">2027 축복 예언</span>
+            <span class="p-no">2027년 예언</span>
             <span class="p-datestamp" id="pStamp">2026.12.31 · 친구야</span>
           </div>
           <h2 class="p-head" id="pHead">연꽃이 네 이름을 불러</h2>
@@ -661,7 +668,7 @@ body.gallery-open{overflow:hidden;}
         </article>
 
         <div class="act-row">
-          <button type="button" class="btn-tock" id="btnAgain">다른 2027 예언 받기</button>
+          <button type="button" class="btn-tock" id="btnAgain">다른 2027년 예언 받기</button>
         </div>
 
         <figure class="talisman-wrap">
@@ -689,11 +696,11 @@ body.gallery-open{overflow:hidden;}
           </div>
           <div class="tile">
             <div class="k">오늘의 수호 아이템</div>
-            <div class="v guard"><img id="guardImg" src="assets/jade_stone.png?v=3" alt=""><span id="guardVal">연두 옥돌</span></div>
+            <div class="v guard"><img id="guardImg" src="assets/jade_stone.png?v=4" alt=""><span id="guardVal">연두 옥돌</span></div>
           </div>
           <div class="tile">
             <div class="k">생일 수호 아이템</div>
-            <div class="v guard"><img id="bgImg" src="assets/lotus_pond.png?v=3" alt=""><span id="bgVal">연꽃 화분</span></div>
+            <div class="v guard"><img id="bgImg" src="assets/lotus_pond.png?v=4" alt=""><span id="bgVal">연꽃 화분</span></div>
             <div class="sub" id="bgSub">생일이 골라 준 수호 · 생일수 9</div>
           </div>
           <div class="tile span2">
@@ -710,7 +717,7 @@ body.gallery-open{overflow:hidden;}
       </div>
 
       <footer class="statusbar">
-        <span class="st-msg" id="statusMsg">Last seen: 오늘도 평온 🪷 · 2027 축복 예언 준비 완료</span>
+        <span class="st-msg" id="statusMsg">Last seen: 오늘도 평온 🪷 · 2027년 예언 준비 완료</span>
         <span class="st-dots" aria-hidden="true"><i></i><i></i><i></i></span>
       </footer>
     </section>
@@ -718,7 +725,7 @@ body.gallery-open{overflow:hidden;}
     <!-- GOOD karma gallery window -->
     <section class="win gallery-win" id="galleryWin" aria-label="GOOD karma 보관함">
       <header class="win-bar">
-        <img class="bar-ico" src="assets/lotus_pond.png?v=3" alt="">
+        <img class="bar-ico" src="assets/lotus_pond.png?v=4" alt="">
         <h2 class="win-title">GOOD karma 보관함</h2>
         <span class="win-btns">
           <button type="button" class="gal-close" id="galClose" aria-label="보관함 닫기">✕</button>
@@ -734,18 +741,18 @@ body.gallery-open{overflow:hidden;}
   <!-- taskbar -->
   <nav class="taskbar" aria-label="시작 메뉴와 열린 창">
     <button type="button" class="start-btn" id="startBtn" aria-haspopup="true" aria-expanded="false">
-      <img src="assets/lotus_pink.png?v=3" alt="">start
+      <img src="assets/lotus_pink.png?v=4" alt="">start
     </button>
     <div class="task-tabs">
-      <button type="button" class="ttab active" id="tabBless">2027 축복 예언 메신저</button>
+      <button type="button" class="ttab active" id="tabBless">2027년 예언</button>
       <button type="button" class="ttab" id="tabKarma">GOOD karma <span class="n" id="karmaCount">(0)</span></button>
     </div>
     <div class="clock" id="clock">오후 3:30</div>
   </nav>
 
   <div class="startmenu" id="startMenu" hidden>
-    <div class="startmenu-bar"><img src="assets/lotus_pink.png?v=3" alt="">2027 축복 예언 메뉴</div>
-    <button type="button" id="smNew">2027 예언 받기</button>
+    <div class="startmenu-bar"><img src="assets/lotus_pink.png?v=4" alt="">2027년 예언 메뉴</div>
+    <button type="button" id="smNew">2027년 예언 받기</button>
     <button type="button" id="smKarma">GOOD karma 보관함</button>
     <button type="button" id="smSound">알림 소리 켜기/끄기</button>
   </div>
@@ -770,7 +777,7 @@ body.gallery-open{overflow:hidden;}
 <script>
 'use strict';
 /* =====================================================================
-   1. 오늘의 축복 쪽지 = 핵심 축복 100 × 다정한 문장 패턴 5
+   1. 2027년 예언 = 핵심 축복 100 × 다정한 문장 패턴 5
    ===================================================================== */
 const CORES = [
   /* A. 재물·금전운 (10) */
@@ -901,7 +908,7 @@ const PATTERNS = [
    tail:'이 축복은 네가 아무것도 안 해도 이미 이루어져. 너는 그럴 자격이 충분한 사람이야.'},
   {lead:'너라는 사람, 참 귀하다는 말을 오늘은 꼭 해 두고 싶어.',
    tail:'그러니 오늘은 네가 얼마나 반짝이는 사람인지 마음껏 누려. 우주가 네 편이야.'},
-  {lead:'두구두구 — 오늘의 축복 쪽지가 도착했어. 꼭 전하고 싶은 말이 있어.',
+  {lead:'두구두구 — 2027년 예언이 도착했어. 꼭 전하고 싶은 말이 있어.',
    tail:'그러니 오늘은 어깨 펴고 네가 가고 싶은 쪽으로 한 걸음만. 길이 알아서 열려.'},
   {lead:'바람이 네 쪽으로 불어. 좋은 냄새가 나는 걸 보니, 오늘의 운은 네 편이야.',
    tail:'끝. 오늘은 웃는 날 확정이야. 축하해, 오늘의 주인공은 바로 너야!'},
@@ -1092,7 +1099,7 @@ function makeState(input, seed){
   const groups = detectGroups(input.worry);
   const name = clampStr(input.name, 14) || '친구야';
 
-  /* 쪽지 고르기: 고민 태그에 맞는 축복을 우선(72%), 아니면 전체에서 */
+  /* 2027년 예언 고르기: 고민 태그에 맞는 축복을 우선(72%), 아니면 전체에서 */
   let pool = [];
   if(groups.length){
     pool = CORES.map((c,i)=>i).filter(i => CORES[i].t.some(t => groups.includes(t)));
@@ -1101,7 +1108,7 @@ function makeState(input, seed){
   do{
     coreIdx = (pool.length && rng() < 0.72) ? pool[Math.floor(rng()*pool.length)] : Math.floor(rng()*CORES.length);
     patIdx = Math.floor(rng()*PATTERNS.length);
-    no = coreIdx * PATTERNS.length + patIdx + 1; /* 쪽지 일련번호 */
+    no = coreIdx * PATTERNS.length + patIdx + 1; /* 2027년 예언 일련번호 */
     guard++;
   } while(guard<40 && (no === makeState._lastNo || (makeState._recent||[]).includes(no)));
   makeState._lastNo = no;
@@ -1178,7 +1185,7 @@ function loadImages(){
     const im=new Image();
     im.onload=()=>{ IMGS[id]={img:im, outline:makeOutline(im, 14), w:im.naturalWidth, h:im.naturalHeight}; res(); };
     im.onerror=()=>{ IMGS[id]=null; res(); };
-    im.src='assets/'+id+'.png?v=3';
+    im.src='assets/'+id+'.png?v=4';
   })));
   return IMG_READY;
 }
@@ -1284,7 +1291,7 @@ function drawTalisman(ctx, S, scale){
   if(ico) ctx.drawImage(ico.img, WX+18, WY+16, 44, 44*(ico.h/ico.w));
   ctx.font='400 30px Galmuri11, Galmuri9, Pretendard, "Noto Sans KR", sans-serif';
   ctx.fillStyle='#0F1E2C'; ctx.textAlign='left';
-  ctx.fillText('2027 축복 예언 메신저', WX+74, WY+49);
+  ctx.fillText('2027년 예언 메신저', WX+74, WY+49);
 
   /* window buttons */
   const bx=WX+WW-158, by=WY+20, bw=42, bh=32;
@@ -1302,7 +1309,7 @@ function drawTalisman(ctx, S, scale){
   /* --- 5. meta row --- */
   const TOP=MY+MH;           /* = 138 */
   ctx.font='400 38px Galmuri11, Galmuri9, Pretendard, monospace'; ctx.fillStyle=INK; ctx.textAlign='left';
-  ctx.fillText('2027 축복 예언', WX+30, TOP+50);
+  ctx.fillText('2027년 예언', WX+30, TOP+50);
   ctx.font='24px Galmuri11, Galmuri9, Pretendard, monospace'; ctx.fillStyle='#6B6358'; ctx.textAlign='right';
   ctx.fillText('To. '+clampStr(S.name,10)+'  ·  '+S.dateLabel, WX+WW-30, TOP+48);
 
@@ -1332,7 +1339,7 @@ function drawTalisman(ctx, S, scale){
   ctx.shadowColor='transparent'; ctx.lineWidth=2.5; ctx.strokeStyle=INK; ctx.stroke();
   /* label */
   ctx.font='400 21px Galmuri11, Galmuri9, Pretendard, monospace'; ctx.fillStyle='#B4577A'; ctx.textAlign='left';
-  ctx.fillText('✿ 2027 축복 예언', -slip.w/2+38, -slip.h/2+48);
+  ctx.fillText('✿ 2027년 예언', -slip.w/2+38, -slip.h/2+48);
   ctx.save(); ctx.setLineDash([4,6]); ctx.strokeStyle='#D8B7C3'; ctx.lineWidth=2;
   ctx.beginPath(); ctx.moveTo(-slip.w/2+38, -slip.h/2+62); ctx.lineTo(slip.w/2-38, -slip.h/2+62); ctx.stroke(); ctx.restore();
 
@@ -1477,7 +1484,7 @@ function playChime(){
 function toggleSound(){ muted=!muted; savePref(); updateSoundUI(); if(!muted){ playChime(); setStatus('알림 소리를 켰어 🔔'); } else setStatus('알림 소리를 껐어 🔕'); }
 
 /* --- status --- */
-const DEFAULT_STATUS='Last seen: 오늘도 평온 🪷 · 2027 축복 예언 준비 완료';
+const DEFAULT_STATUS='Last seen: 오늘도 평온 🪷 · 2027년 예언 준비 완료';
 let statusTimer=null;
 function setStatus(msg, flash){
   const el=$('statusMsg'); el.textContent=msg; el.classList.toggle('tock-flash', !!flash);
@@ -1509,8 +1516,8 @@ function renderResult(S){
   $('pBody').textContent = S.text;
   if(S.res){ $('pRes').hidden=false; $('pResText').textContent = S.res; } else { $('pRes').hidden=true; }
   const bud = S.stickers.find(x=>x.slot==='buddha');
-  $('resAvatar').src = 'assets/'+(bud? bud.id : 'buddha_pray')+'.png?v=3';
-  $('resSub').textContent = '2027 축복 예언이 도착했어 🪷';
+  $('resAvatar').src = 'assets/'+(bud? bud.id : 'buddha_pray')+'.png?v=4';
+  $('resSub').textContent = '2027년 예언이 도착했어 🪷';
 
   $('kwMain').textContent = S.keyword;
   $('kwSub').textContent = S.keyword2;
@@ -1520,14 +1527,14 @@ function renderResult(S){
   $('timeVal').textContent = S.timeLabel;
   $('timeVibe').textContent = S.timeVibe;
   $('actionVal').textContent = S.action;
-  $('guardImg').src = 'assets/'+S.guardian+'.png?v=3';
+  $('guardImg').src = 'assets/'+S.guardian+'.png?v=4';
   $('guardVal').textContent = S.guardianName;
   if(S.birthGuardian){
-    $('bgImg').src = 'assets/'+S.birthGuardian+'.png?v=3';
+    $('bgImg').src = 'assets/'+S.birthGuardian+'.png?v=4';
     $('bgVal').textContent = S.birthGuardianName;
     $('bgSub').textContent = '생일이 골라 준 수호' + (S.lifeNum ? ' · 생일수 '+S.lifeNum : '');
   } else {
-    $('bgImg').src = 'assets/lotus_pond.png?v=3';
+    $('bgImg').src = 'assets/lotus_pond.png?v=4';
     $('bgVal').textContent = '생일을 적으면 여기!';
     $('bgSub').textContent = '생일은 수호 아이템을 고르는 데만 살짝 쓰여';
   }
@@ -1550,7 +1557,7 @@ let FONTS_READY = false;
 function ensureFonts(){
   if(FONTS_READY) return Promise.resolve();
   if(!(document.fonts && document.fonts.load)){ FONTS_READY = true; return Promise.resolve(); }
-  const sample = '2027 축복 예언 가나다 ABC';
+  const sample = '2027년 예언 가나다 ABC';
   return Promise.all([
     document.fonts.load('16px Galmuri11', sample),
     document.fonts.load('bold 16px Galmuri11', sample),
@@ -1618,12 +1625,12 @@ function renderGallery(){
     const bud = (it.stickers||[]).find(x=>x.slot==='buddha') || {id:'buddha_pray'};
     const ac = (it.stickers||[]).find(x=>x.slot==='a1' || x.slot==='f2') || {id:'lotus_pink'};
     const btn=document.createElement('button'); btn.type='button'; btn.className='karma-open';
-    btn.innerHTML = '<span class="karma-thumbs"><img alt="" src="assets/'+bud.id+'.png?v=3"><img alt="" src="assets/'+ac.id+'.png?v=3"></span>'+
-      '<span class="karma-info"><span class="karma-no">2027 축복 예언 · '+(it.dateLabel||'')+'</span><br>'+
+    btn.innerHTML = '<span class="karma-thumbs"><img alt="" src="assets/'+bud.id+'.png?v=4"><img alt="" src="assets/'+ac.id+'.png?v=4"></span>'+
+      '<span class="karma-info"><span class="karma-no">2027년 예언 · '+(it.dateLabel||'')+'</span><br>'+
       '<span class="karma-head"></span><br><span class="karma-meta"></span></span>';
     btn.querySelector('.karma-head').textContent = it.headline;
     btn.querySelector('.karma-meta').textContent = (it.name||'친구야')+' · '+it.keyword+' · '+it.colorName;
-    btn.setAttribute('aria-label', it.headline+' 쪽지 열어 보기');
+    btn.setAttribute('aria-label', it.headline+' 2027년 예언 열어 보기');
     btn.onclick = ()=>{ openSaved(it.savedKey); };
     const del=document.createElement('button'); del.type='button'; del.className='karma-del'; del.textContent='✕'; del.setAttribute('aria-label','삭제');
     let armTimer=null;
@@ -1643,7 +1650,7 @@ function openSaved(key){
   renderResult(it);
   closeGallery();
   $('tabBless').classList.add('active'); $('tabKarma').classList.remove('active');
-  setStatus('보관함에서 2027 축복 예언을 꺼냈어 🪷');
+  setStatus('보관함에서 2027년 예언을 꺼냈어 🪷');
   scrollToWin();
 }
 function openGallery(){
@@ -1684,7 +1691,7 @@ function closeSaveModal(){
   document.documentElement.style.overflow = '';
 }
 function downloadTalisman(){
-  const S=state.cur; if(!S){ setStatus('먼저 2027 축복 예언을 받아 줘 🪷'); return; }
+  const S=state.cur; if(!S){ setStatus('먼저 2027년 예언을 받아 줘 🪷'); return; }
   let url = '';
   try{
     const c=document.createElement('canvas'); c.width=CARD_W*2; c.height=CARD_H*2;
@@ -1740,7 +1747,7 @@ function init(){
   $('blessingForm').addEventListener('submit', (e)=>{ e.preventDefault(); submitDraw(); });
   $('btnAgain').addEventListener('click', ()=>{
     const inp = readInputs(true);
-    doTock(()=>{ drawNew(inp); setStatus('또 하나의 2027 축복 예언이 도착했어! 🪷', true); });
+    doTock(()=>{ drawNew(inp); setStatus('또 하나의 2027년 예언이 도착했어! 🪷', true); });
   });
   $('btnDownload').addEventListener('click', downloadTalisman);
   $('saveClose').addEventListener('click', closeSaveModal);
@@ -1823,7 +1830,7 @@ function submitDraw(){
     await loadImages();
     drawNew(inp);
     scrollToWin();
-    setStatus('2027 축복 예언이 도착했어 🪷', true);
+    setStatus('2027년 예언이 도착했어 🪷', true);
   });
 }
 
